@@ -1,0 +1,54 @@
+[
+  {
+    "id": "d9760f47-da94-4d93-ad82-5e302e05e43e",
+    "orderNumber": "SO-2026-001",
+    "date": "2026-06-01",
+    "customer": "PT Teknologi Maju",
+    "items": "5x Laptop ProMax, 5x Monitor UltraWide",
+    "total": 137000000,
+    "status": "Confirmed",
+    "paymentStatus": "Partial",
+    "dueDate": "2026-07-01",
+    "createdAt": "2026-06-02T05:52:23.042Z",
+    "updatedAt": "2026-06-02T05:52:23.042Z"
+  },
+  {
+    "id": "d683ccff-2168-4b1a-ae24-bc01f23ecee9",
+    "orderNumber": "SO-2026-002",
+    "date": "2026-06-01",
+    "customer": "PT Global Infrastruktur",
+    "items": "2x Server Rack 42U, 2x UPS 3000VA",
+    "total": 114000000,
+    "status": "Shipped",
+    "paymentStatus": "Unpaid",
+    "dueDate": "2026-07-15",
+    "createdAt": "2026-06-02T05:52:23.042Z",
+    "updatedAt": "2026-06-02T05:52:23.042Z"
+  },
+  {
+    "id": "95c11a88-1ad5-4180-8417-a5a3601f7eb7",
+    "orderNumber": "SO-2026-003",
+    "date": "2026-06-02",
+    "customer": "CV Mitra Solusi",
+    "items": "20x Keyboard Mechanical, 20x Mouse Wireless",
+    "total": 45000000,
+    "status": "Processing",
+    "paymentStatus": "Paid",
+    "dueDate": "2026-06-30",
+    "createdAt": "2026-06-02T05:52:23.042Z",
+    "updatedAt": "2026-06-02T05:52:23.042Z"
+  },
+  {
+    "id": "df735127-b559-483a-b9d6-abb6be3dffd4",
+    "orderNumber": "SO-2026-004",
+    "date": "2026-06-02",
+    "customer": "Toko Komputer Jaya",
+    "items": "10x Printer LaserJet, 5x Webcam 4K",
+    "total": 69000000,
+    "status": "Draft",
+    "paymentStatus": "Unpaid",
+    "dueDate": "2026-07-02",
+    "createdAt": "2026-06-02T05:52:23.042Z",
+    "updatedAt": "2026-06-02T05:52:23.042Z"
+  }
+]

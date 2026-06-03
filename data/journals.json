@@ -1,0 +1,74 @@
+[
+  {
+    "id": "14ba3e73-0b8a-4f13-9abb-fc4dc708ee6b",
+    "date": "2026-06-01",
+    "reference": "JV-001",
+    "description": "Penjualan Produk A",
+    "debitAccount": "Kas & Bank",
+    "creditAccount": "Pendapatan Penjualan",
+    "amount": 150000000,
+    "status": "Posted",
+    "createdAt": "2026-06-02T05:52:23.032Z",
+    "updatedAt": "2026-06-02T05:52:23.032Z"
+  },
+  {
+    "id": "257dff38-83a8-4cdf-b985-7d2007cb16a2",
+    "date": "2026-06-01",
+    "reference": "JV-002",
+    "description": "Pembelian Bahan Baku",
+    "debitAccount": "Persediaan",
+    "creditAccount": "Hutang Usaha",
+    "amount": 85000000,
+    "status": "Posted",
+    "createdAt": "2026-06-02T05:52:23.032Z",
+    "updatedAt": "2026-06-02T05:52:23.032Z"
+  },
+  {
+    "id": "ab53ff3d-b3ce-4de0-ab10-8da7b48dd591",
+    "date": "2026-06-01",
+    "reference": "JV-003",
+    "description": "Pembayaran Gaji Mei",
+    "debitAccount": "Beban Gaji",
+    "creditAccount": "Kas & Bank",
+    "amount": 180000000,
+    "status": "Posted",
+    "createdAt": "2026-06-02T05:52:23.032Z",
+    "updatedAt": "2026-06-02T05:52:23.032Z"
+  },
+  {
+    "id": "f713841d-7b61-4883-9492-fed7945aee0d",
+    "date": "2026-06-02",
+    "reference": "JV-004",
+    "description": "Penerimaan Piutang PT ABC",
+    "debitAccount": "Kas & Bank",
+    "creditAccount": "Piutang Usaha",
+    "amount": 200000000,
+    "status": "Posted",
+    "createdAt": "2026-06-02T05:52:23.032Z",
+    "updatedAt": "2026-06-02T05:52:23.032Z"
+  },
+  {
+    "id": "00e43248-31e5-49f5-8400-84fee129f49a",
+    "date": "2026-06-02",
+    "reference": "JV-005",
+    "description": "Beban Listrik & Air",
+    "debitAccount": "Beban Operasional",
+    "creditAccount": "Kas & Bank",
+    "amount": 25000000,
+    "status": "Draft",
+    "createdAt": "2026-06-02T05:52:23.032Z",
+    "updatedAt": "2026-06-02T05:52:23.032Z"
+  },
+  {
+    "id": "0ccf6745-b43f-4785-839b-6d2faac5a696",
+    "date": "2026-06-02",
+    "reference": "JV-006",
+    "description": "Penjualan Jasa Konsulting",
+    "debitAccount": "Piutang Usaha",
+    "creditAccount": "Pendapatan Jasa",
+    "amount": 75000000,
+    "status": "Posted",
+    "createdAt": "2026-06-02T05:52:23.032Z",
+    "updatedAt": "2026-06-02T05:52:23.032Z"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "5d8b47ed-03e2-46c7-b28a-4c6a20d36622",
+    "code": "1000",
+    "name": "Kas & Bank",
+    "type": "Asset",
+    "balance": 2500000000,
+    "category": "Current Asset",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "1eff77b5-a8e9-4c3b-a995-6a51ebf57b14",
+    "code": "1100",
+    "name": "Piutang Usaha",
+    "type": "Asset",
+    "balance": 850000000,
+    "category": "Current Asset",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "f939674a-5c0c-49c8-b02a-ff8329ff03d3",
+    "code": "1200",
+    "name": "Persediaan",
+    "type": "Asset",
+    "balance": 1200000000,
+    "category": "Current Asset",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "df4db34e-1ed2-4b32-9155-42fabe6d75bb",
+    "code": "1300",
+    "name": "Aset Tetap",
+    "type": "Asset",
+    "balance": 3500000000,
+    "category": "Fixed Asset",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "721a9ad9-9e97-4c95-ae69-880970c1cbb4",
+    "code": "2000",
+    "name": "Hutang Usaha",
+    "type": "Liability",
+    "balance": 650000000,
+    "category": "Current Liability",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "f0cd53f4-cb71-4049-9a8d-120259af9f10",
+    "code": "2100",
+    "name": "Hutang Bank",
+    "type": "Liability",
+    "balance": 1500000000,
+    "category": "Long-term Liability",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "a5bcad0e-756c-426b-9aac-bee84fc46745",
+    "code": "3000",
+    "name": "Modal Saham",
+    "type": "Equity",
+    "balance": 4000000000,
+    "category": "Equity",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "4799471c-76e3-4579-b7c1-b7510d9c3dec",
+    "code": "3100",
+    "name": "Laba Ditahan",
+    "type": "Equity",
+    "balance": 1900000000,
+    "category": "Equity",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "94456242-3e6d-45f4-abe7-b95e6fd532af",
+    "code": "4000",
+    "name": "Pendapatan Penjualan",
+    "type": "Revenue",
+    "balance": 8500000000,
+    "category": "Revenue",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "2b709fd0-6469-4263-8405-b0656357d27b",
+    "code": "4100",
+    "name": "Pendapatan Jasa",
+    "type": "Revenue",
+    "balance": 2200000000,
+    "category": "Revenue",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "94ba00b5-2335-4bd3-ac5f-c90ae3750d19",
+    "code": "5000",
+    "name": "Harga Pokok Penjualan",
+    "type": "Expense",
+    "balance": 5100000000,
+    "category": "COGS",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "f4b5b48c-4841-466a-a06e-44b46b232da2",
+    "code": "5100",
+    "name": "Beban Gaji",
+    "type": "Expense",
+    "balance": 1800000000,
+    "category": "Operating Expense",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "22bfbaa0-8316-418f-9eda-7e638cf52981",
+    "code": "5200",
+    "name": "Beban Operasional",
+    "type": "Expense",
+    "balance": 950000000,
+    "category": "Operating Expense",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  },
+  {
+    "id": "21845b7b-1d0d-4a62-85d1-c2adc4035244",
+    "code": "5300",
+    "name": "Beban Marketing",
+    "type": "Expense",
+    "balance": 600000000,
+    "category": "Operating Expense",
+    "createdAt": "2026-06-02T05:52:23.031Z",
+    "updatedAt": "2026-06-02T05:52:23.031Z"
+  }
+]

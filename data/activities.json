@@ -1,0 +1,72 @@
+[
+  {
+    "id": "6a57465f-b19d-4c99-a2af-365d15759d21",
+    "date": "2026-06-02T08:15:00",
+    "user": "Ahmad Wijaya",
+    "module": "Finance",
+    "action": "Membuat jurnal JV-005",
+    "type": "create",
+    "createdAt": "2026-06-02T05:52:23.047Z",
+    "updatedAt": "2026-06-02T05:52:23.047Z"
+  },
+  {
+    "id": "0eca40c6-313d-40a3-8b6b-6e805133c054",
+    "date": "2026-06-02T08:30:00",
+    "user": "Rina Fitriani",
+    "module": "Sales",
+    "action": "Update status SO-2026-002 ke Shipped",
+    "type": "update",
+    "createdAt": "2026-06-02T05:52:23.047Z",
+    "updatedAt": "2026-06-02T05:52:23.047Z"
+  },
+  {
+    "id": "f67e031e-2a71-4827-ac8e-93b361fe0d77",
+    "date": "2026-06-02T09:00:00",
+    "user": "Rudi Hartono",
+    "module": "Inventory",
+    "action": "Terima barang PO-2026-002",
+    "type": "update",
+    "createdAt": "2026-06-02T05:52:23.047Z",
+    "updatedAt": "2026-06-02T05:52:23.047Z"
+  },
+  {
+    "id": "327a9600-e562-4134-96e7-f8ca41b574fb",
+    "date": "2026-06-02T09:15:00",
+    "user": "Hendra Kusuma",
+    "module": "Sales",
+    "action": "Tambah lead baru: Universitas Nusantara",
+    "type": "create",
+    "createdAt": "2026-06-02T05:52:23.047Z",
+    "updatedAt": "2026-06-02T05:52:23.047Z"
+  },
+  {
+    "id": "f2a190ac-aee6-43e9-81e5-7f4f40173fac",
+    "date": "2026-06-02T09:30:00",
+    "user": "Siti Rahayu",
+    "module": "HR",
+    "action": "Update status cuti Putri Wulandari",
+    "type": "update",
+    "createdAt": "2026-06-02T05:52:23.047Z",
+    "updatedAt": "2026-06-02T05:52:23.047Z"
+  },
+  {
+    "id": "d4b945e4-95c2-480f-9038-acb6995e3ab6",
+    "date": "2026-06-02T10:00:00",
+    "user": "Lisa Permata",
+    "module": "Finance",
+    "action": "Posting jurnal JV-004",
+    "type": "update",
+    "createdAt": "2026-06-02T05:52:23.047Z",
+    "updatedAt": "2026-06-02T05:52:23.047Z"
+  },
+  {
+    "id": "cc4d2ba7-8937-42a2-8b86-4c7dc928471e",
+    "date": "2026-06-02T10:30:00",
+    "user": "Budi Santoso",
+    "module": "Procurement",
+    "action": "Buat PO-2026-005 ke PT Distributor Utama",
+    "type": "create",
+    "createdAt": "2026-06-02T05:52:23.047Z",
+    "updatedAt": "2026-06-02T05:52:23.047Z"
+  }
+]

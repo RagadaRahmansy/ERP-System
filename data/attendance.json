@@ -1,0 +1,90 @@
+[
+  {
+    "id": "5bde6e4f-adab-42c8-a67f-c6a1d5d7b1e2",
+    "employeeName": "Budi Santoso",
+    "date": "2026-06-02",
+    "checkIn": "08:00",
+    "checkOut": "17:05",
+    "status": "Present",
+    "overtime": 0,
+    "createdAt": "2026-06-02T05:52:23.029Z",
+    "updatedAt": "2026-06-02T05:52:23.029Z"
+  },
+  {
+    "id": "ec305ec9-790b-4aa9-bb14-a9327a27b87a",
+    "employeeName": "Siti Rahayu",
+    "date": "2026-06-02",
+    "checkIn": "07:55",
+    "checkOut": "17:00",
+    "status": "Present",
+    "overtime": 0,
+    "createdAt": "2026-06-02T05:52:23.029Z",
+    "updatedAt": "2026-06-02T05:52:23.029Z"
+  },
+  {
+    "id": "6c8376ce-c311-47f4-96ac-94fc481e4864",
+    "employeeName": "Ahmad Wijaya",
+    "date": "2026-06-02",
+    "checkIn": "08:15",
+    "checkOut": "17:30",
+    "status": "Late",
+    "overtime": 0.5,
+    "createdAt": "2026-06-02T05:52:23.029Z",
+    "updatedAt": "2026-06-02T05:52:23.029Z"
+  },
+  {
+    "id": "dd0b9670-98e7-43df-972b-bd1de7e2367b",
+    "employeeName": "Dewi Lestari",
+    "date": "2026-06-02",
+    "checkIn": "08:00",
+    "checkOut": "18:00",
+    "status": "Present",
+    "overtime": 1,
+    "createdAt": "2026-06-02T05:52:23.029Z",
+    "updatedAt": "2026-06-02T05:52:23.029Z"
+  },
+  {
+    "id": "701c0660-9c10-4f35-8ca8-a1004d5f109d",
+    "employeeName": "Rudi Hartono",
+    "date": "2026-06-02",
+    "checkIn": "07:50",
+    "checkOut": "17:00",
+    "status": "Present",
+    "overtime": 0,
+    "createdAt": "2026-06-02T05:52:23.029Z",
+    "updatedAt": "2026-06-02T05:52:23.029Z"
+  },
+  {
+    "id": "d3113f70-8a60-43e7-8a02-0c1e2d2a4997",
+    "employeeName": "Rina Fitriani",
+    "date": "2026-06-02",
+    "checkIn": "",
+    "checkOut": "",
+    "status": "Absent",
+    "overtime": 0,
+    "createdAt": "2026-06-02T05:52:23.029Z",
+    "updatedAt": "2026-06-02T05:52:23.029Z"
+  },
+  {
+    "id": "2ee4c0e8-86f0-462c-9cf8-798168d43a47",
+    "employeeName": "Andi Prasetyo",
+    "date": "2026-06-02",
+    "checkIn": "08:05",
+    "checkOut": "17:10",
+    "status": "Present",
+    "overtime": 0,
+    "createdAt": "2026-06-02T05:52:23.029Z",
+    "updatedAt": "2026-06-02T05:52:23.029Z"
+  },
+  {
+    "id": "dcfc7f74-5c95-45ec-801b-5c1e9e5c8da1",
+    "employeeName": "Maya Putri",
+    "date": "2026-06-02",
+    "checkIn": "09:00",
+    "checkOut": "18:00",
+    "status": "Late",
+    "overtime": 0,
+    "createdAt": "2026-06-02T05:52:23.029Z",
+    "updatedAt": "2026-06-02T05:52:23.029Z"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "0fdd1aa9-ede9-4740-b197-955a0747fc49",
+    "name": "Engineering",
+    "code": "ENG",
+    "head": "Budi Santoso",
+    "budget": 500000000,
+    "createdAt": "2026-06-02T05:52:23.022Z",
+    "updatedAt": "2026-06-02T05:52:23.025Z"
+  },
+  {
+    "id": "a50782cf-34ea-431b-9776-d918d4c3cdc2",
+    "name": "Human Resources",
+    "code": "HR",
+    "head": "Siti Rahayu",
+    "budget": 200000000,
+    "createdAt": "2026-06-02T05:52:23.025Z",
+    "updatedAt": "2026-06-02T05:52:23.025Z"
+  },
+  {
+    "id": "a9896ef7-d779-4227-9028-05510d5395ca",
+    "name": "Finance",
+    "code": "FIN",
+    "head": "Ahmad Wijaya",
+    "budget": 300000000,
+    "createdAt": "2026-06-02T05:52:23.025Z",
+    "updatedAt": "2026-06-02T05:52:23.025Z"
+  },
+  {
+    "id": "ad28ab6d-4619-4983-8822-bfe1679cd5c9",
+    "name": "Marketing",
+    "code": "MKT",
+    "head": "Dewi Lestari",
+    "budget": 400000000,
+    "createdAt": "2026-06-02T05:52:23.025Z",
+    "updatedAt": "2026-06-02T05:52:23.025Z"
+  },
+  {
+    "id": "583491a5-e848-4585-b192-ea78b281dfed",
+    "name": "Operations",
+    "code": "OPS",
+    "head": "Rudi Hartono",
+    "budget": 350000000,
+    "createdAt": "2026-06-02T05:52:23.025Z",
+    "updatedAt": "2026-06-02T05:52:23.025Z"
+  },
+  {
+    "id": "36ceaca2-f65b-44a4-acd7-947ad79d78e3",
+    "name": "Sales",
+    "code": "SAL",
+    "head": "Rina Fitriani",
+    "budget": 450000000,
+    "createdAt": "2026-06-02T05:52:23.025Z",
+    "updatedAt": "2026-06-02T05:52:23.025Z"
+  }
+]

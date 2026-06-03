@@ -1,0 +1,50 @@
+[
+  {
+    "id": "c45a3479-85fe-445b-9c5d-2db1e957c01b",
+    "refNumber": "INV-001",
+    "type": "Piutang",
+    "partner": "PT Teknologi Maju",
+    "date": "2026-05-15",
+    "dueDate": "2026-06-15",
+    "amount": 125000000,
+    "status": "Lunas",
+    "createdAt": "2026-06-03T21:06:17.335Z",
+    "updatedAt": "2026-06-03T21:12:42.535Z"
+  },
+  {
+    "id": "9e78889a-9566-48bd-ab91-0963200acbac",
+    "refNumber": "INV-002",
+    "type": "Piutang",
+    "partner": "CV Mitra Solusi",
+    "date": "2026-05-20",
+    "dueDate": "2026-06-20",
+    "amount": 45000000,
+    "status": "Belum Lunas",
+    "createdAt": "2026-06-03T21:06:17.337Z",
+    "updatedAt": "2026-06-03T21:06:17.337Z"
+  },
+  {
+    "id": "ee0e1a4d-d5e4-4c0a-9b2f-a4143f796694",
+    "refNumber": "BILL-001",
+    "type": "Hutang",
+    "partner": "PT Distributor Utama",
+    "date": "2026-05-28",
+    "dueDate": "2026-06-27",
+    "amount": 35000000,
+    "status": "Lunas",
+    "createdAt": "2026-06-03T21:06:17.337Z",
+    "updatedAt": "2026-06-03T21:06:17.337Z"
+  },
+  {
+    "id": "4b49ad0f-7e2f-45dd-9ba8-36eb91d36fea",
+    "refNumber": "BILL-002",
+    "type": "Hutang",
+    "partner": "CV Aksesoris Komputer",
+    "date": "2026-06-01",
+    "dueDate": "2026-06-15",
+    "amount": 15000000,
+    "status": "Belum Lunas",
+    "createdAt": "2026-06-03T21:06:17.337Z",
+    "updatedAt": "2026-06-03T21:06:17.337Z"
+  }
+]

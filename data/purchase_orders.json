@@ -1,0 +1,67 @@
+[
+  {
+    "id": "528d6310-2271-4ebd-8b49-e598f5987f71",
+    "poNumber": "PO-2026-001",
+    "date": "2026-05-28",
+    "supplier": "PT Distributor Utama",
+    "items": "50x Laptop ProMax 15\"",
+    "total": 700000000,
+    "status": "Received",
+    "paymentStatus": "Paid",
+    "expectedDate": "2026-06-01",
+    "createdAt": "2026-06-02T05:52:23.045Z",
+    "updatedAt": "2026-06-02T05:52:23.045Z"
+  },
+  {
+    "id": "07bdcbc0-6226-43f5-afa8-3ad5062ba20a",
+    "poNumber": "PO-2026-002",
+    "date": "2026-05-30",
+    "supplier": "CV Aksesoris Komputer",
+    "items": "200x Keyboard Mechanical RGB",
+    "total": 160000000,
+    "status": "Received",
+    "paymentStatus": "Partial",
+    "expectedDate": "2026-06-02",
+    "createdAt": "2026-06-02T05:52:23.045Z",
+    "updatedAt": "2026-06-02T05:52:23.045Z"
+  },
+  {
+    "id": "7ec32296-4c7e-440f-940b-c39cdfe398fb",
+    "poNumber": "PO-2026-003",
+    "date": "2026-06-01",
+    "supplier": "PT Server Indonesia",
+    "items": "10x Server Rack 42U",
+    "total": 320000000,
+    "status": "Shipped",
+    "paymentStatus": "Unpaid",
+    "expectedDate": "2026-06-10",
+    "createdAt": "2026-06-02T05:52:23.045Z",
+    "updatedAt": "2026-06-02T05:52:23.045Z"
+  },
+  {
+    "id": "6e3dafab-6414-4988-92cc-a8cccf5a6833",
+    "poNumber": "PO-2026-004",
+    "date": "2026-06-02",
+    "supplier": "Global Tech Supply",
+    "items": "100x Webcam 4K HDR, 50x Headset NC",
+    "total": 280000000,
+    "status": "Confirmed",
+    "paymentStatus": "Unpaid",
+    "expectedDate": "2026-06-20",
+    "createdAt": "2026-06-02T05:52:23.045Z",
+    "updatedAt": "2026-06-02T05:52:23.045Z"
+  },
+  {
+    "id": "1f0c614f-94fb-4add-933e-0d59ca8400a2",
+    "poNumber": "PO-2026-005",
+    "date": "2026-06-02",
+    "supplier": "PT Distributor Utama",
+    "items": "30x Monitor UltraWide 34\"",
+    "total": 195000000,
+    "status": "Draft",
+    "paymentStatus": "Unpaid",
+    "expectedDate": "2026-06-25",
+    "createdAt": "2026-06-02T05:52:23.045Z",
+    "updatedAt": "2026-06-02T05:52:23.045Z"
+  }
+]

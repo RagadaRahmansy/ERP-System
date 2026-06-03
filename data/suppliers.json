@@ -1,0 +1,58 @@
+[
+  {
+    "id": "c10ff2de-1ac9-46e1-9db3-b747d5219992",
+    "name": "PT Distributor Utama",
+    "contact": "Bapak Joko",
+    "email": "joko@distutama.com",
+    "phone": "021-6661234",
+    "address": "Jakarta Pusat",
+    "category": "Electronics",
+    "rating": 4.5,
+    "status": "Active",
+    "paymentTerms": "Net 30",
+    "createdAt": "2026-06-02T05:52:23.044Z",
+    "updatedAt": "2026-06-02T05:52:23.044Z"
+  },
+  {
+    "id": "a3df363b-a0b5-47bb-b19d-f053e1e9797e",
+    "name": "CV Aksesoris Komputer",
+    "contact": "Ibu Ratna",
+    "email": "ratna@akseskomp.com",
+    "phone": "022-6665678",
+    "address": "Bandung",
+    "category": "Accessories",
+    "rating": 4.2,
+    "status": "Active",
+    "paymentTerms": "Net 14",
+    "createdAt": "2026-06-02T05:52:23.044Z",
+    "updatedAt": "2026-06-02T05:52:23.044Z"
+  },
+  {
+    "id": "773e543a-f1ce-4915-beb7-0665def25777",
+    "name": "PT Server Indonesia",
+    "contact": "Bapak Bambang",
+    "email": "bambang@serverid.com",
+    "phone": "021-6669012",
+    "address": "Jakarta Timur",
+    "category": "Infrastructure",
+    "rating": 4.8,
+    "status": "Active",
+    "paymentTerms": "Net 45",
+    "createdAt": "2026-06-02T05:52:23.044Z",
+    "updatedAt": "2026-06-02T05:52:23.044Z"
+  },
+  {
+    "id": "e7fd72e5-2407-4ecf-97c6-6354a9eab264",
+    "name": "Global Tech Supply",
+    "contact": "Mr. James",
+    "email": "james@globaltech.com",
+    "phone": "+65-12345678",
+    "address": "Singapore",
+    "category": "Electronics",
+    "rating": 4.6,
+    "status": "Active",
+    "paymentTerms": "Net 60",
+    "createdAt": "2026-06-02T05:52:23.044Z",
+    "updatedAt": "2026-06-02T05:52:23.044Z"
+  }
+]

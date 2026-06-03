@@ -1,0 +1,62 @@
+[
+  {
+    "id": "3340ef16-cfaf-4ad2-a4f0-7b9a7de36357",
+    "date": "2026-06-01",
+    "product": "Laptop ProMax 15\"",
+    "type": "IN",
+    "quantity": 50,
+    "warehouse": "Gudang Utama Jakarta",
+    "reference": "PO-001",
+    "notes": "Pembelian dari Supplier A",
+    "createdAt": "2026-06-02T05:52:23.037Z",
+    "updatedAt": "2026-06-02T05:52:23.037Z"
+  },
+  {
+    "id": "8f877232-828f-4c94-a0db-a6dd53be1bb5",
+    "date": "2026-06-01",
+    "product": "Monitor UltraWide 34\"",
+    "type": "OUT",
+    "quantity": 10,
+    "warehouse": "Gudang Utama Jakarta",
+    "reference": "SO-001",
+    "notes": "Penjualan ke PT XYZ",
+    "createdAt": "2026-06-02T05:52:23.037Z",
+    "updatedAt": "2026-06-02T05:52:23.037Z"
+  },
+  {
+    "id": "0f935100-ca89-4a27-954a-470ad6126e30",
+    "date": "2026-06-02",
+    "product": "Keyboard Mechanical RGB",
+    "type": "IN",
+    "quantity": 200,
+    "warehouse": "Gudang Surabaya",
+    "reference": "PO-002",
+    "notes": "Restock dari Supplier B",
+    "createdAt": "2026-06-02T05:52:23.037Z",
+    "updatedAt": "2026-06-02T05:52:23.037Z"
+  },
+  {
+    "id": "df8126ad-7d22-45b2-b3e7-9dfa42335509",
+    "date": "2026-06-02",
+    "product": "Server Rack 42U",
+    "type": "OUT",
+    "quantity": 2,
+    "warehouse": "Gudang Utama Jakarta",
+    "reference": "SO-002",
+    "notes": "Pengiriman ke PT ABC",
+    "createdAt": "2026-06-02T05:52:23.037Z",
+    "updatedAt": "2026-06-02T05:52:23.037Z"
+  },
+  {
+    "id": "76753e3c-fd11-477b-b694-f50bb05108e9",
+    "date": "2026-06-02",
+    "product": "Mouse Wireless Pro",
+    "type": "TRANSFER",
+    "quantity": 100,
+    "warehouse": "Gudang Surabaya → Gudang Bandung",
+    "reference": "TF-001",
+    "notes": "Transfer antar gudang",
+    "createdAt": "2026-06-02T05:52:23.037Z",
+    "updatedAt": "2026-06-02T05:52:23.037Z"
+  }
+]

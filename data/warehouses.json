@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cf6b6476-21dd-48bf-9c01-96dfe9555f90",
+    "name": "Gudang Utama Jakarta",
+    "code": "WH-JKT",
+    "location": "Jakarta Utara",
+    "capacity": 5000,
+    "used": 3200,
+    "manager": "Rudi Hartono",
+    "createdAt": "2026-06-02T05:52:23.034Z",
+    "updatedAt": "2026-06-02T05:52:23.034Z"
+  },
+  {
+    "id": "f5eb9058-a275-4642-bbbf-26c8250f5e4d",
+    "name": "Gudang Surabaya",
+    "code": "WH-SBY",
+    "location": "Surabaya",
+    "capacity": 3000,
+    "used": 1800,
+    "manager": "Andi Prasetyo",
+    "createdAt": "2026-06-02T05:52:23.034Z",
+    "updatedAt": "2026-06-02T05:52:23.034Z"
+  },
+  {
+    "id": "f852df2b-02c5-4499-a191-8de0a4da98e3",
+    "name": "Gudang Bandung",
+    "code": "WH-BDG",
+    "location": "Bandung",
+    "capacity": 2000,
+    "used": 950,
+    "manager": "Fajar Nugroho",
+    "createdAt": "2026-06-02T05:52:23.034Z",
+    "updatedAt": "2026-06-02T05:52:23.034Z"
+  }
+]

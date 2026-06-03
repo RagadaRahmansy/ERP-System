@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1bddfc58-5465-4ac9-999f-5e3ddf85e6bd",
+    "name": "PT Teknologi Maju",
+    "contact": "Bapak Surya",
+    "email": "surya@tekno.com",
+    "phone": "021-5551234",
+    "address": "Jakarta Selatan",
+    "type": "Corporate",
+    "creditLimit": 500000000,
+    "outstandingBalance": 125000000,
+    "status": "Active",
+    "createdAt": "2026-06-02T05:52:23.039Z",
+    "updatedAt": "2026-06-02T05:52:23.039Z"
+  },
+  {
+    "id": "dc555b75-74c9-4ac6-94a8-604aa9d2009c",
+    "name": "CV Mitra Solusi",
+    "contact": "Ibu Wati",
+    "email": "wati@mitrasolusi.com",
+    "phone": "021-5555678",
+    "address": "Bandung",
+    "type": "Corporate",
+    "creditLimit": 200000000,
+    "outstandingBalance": 45000000,
+    "status": "Active",
+    "createdAt": "2026-06-02T05:52:23.039Z",
+    "updatedAt": "2026-06-02T05:52:23.039Z"
+  },
+  {
+    "id": "fc503ec9-7cd6-4969-b204-43df76f0652a",
+    "name": "PT Global Infrastruktur",
+    "contact": "Bapak Haris",
+    "email": "haris@global.com",
+    "phone": "031-5559012",
+    "address": "Surabaya",
+    "type": "Corporate",
+    "creditLimit": 1000000000,
+    "outstandingBalance": 350000000,
+    "status": "Active",
+    "createdAt": "2026-06-02T05:52:23.039Z",
+    "updatedAt": "2026-06-02T05:52:23.039Z"
+  },
+  {
+    "id": "86a24b67-34df-4936-9d87-c957ad103b67",
+    "name": "Toko Komputer Jaya",
+    "contact": "Bapak Dedi",
+    "email": "dedi@kompjaya.com",
+    "phone": "022-5553456",
+    "address": "Bandung",
+    "type": "Retail",
+    "creditLimit": 50000000,
+    "outstandingBalance": 12000000,
+    "status": "Active",
+    "createdAt": "2026-06-02T05:52:23.039Z",
+    "updatedAt": "2026-06-02T05:52:23.039Z"
+  },
+  {
+    "id": "6e78d3e7-5c44-4f45-849d-1c1a25c00c26",
+    "name": "PT Data Center Indo",
+    "contact": "Ibu Lia",
+    "email": "lia@datacenter.id",
+    "phone": "021-5557890",
+    "address": "Jakarta Barat",
+    "type": "Corporate",
+    "creditLimit": 2000000000,
+    "outstandingBalance": 780000000,
+    "status": "Active",
+    "createdAt": "2026-06-02T05:52:23.039Z",
+    "updatedAt": "2026-06-02T05:52:23.039Z"
+  }
+]
